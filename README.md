@@ -58,7 +58,14 @@ using SQL and Power BI.
 - Insight: Affordability alone does not determine approval  
 
 ---
-Link to the dashboard: https://app.powerbi.com/groups/me/reports/4475cc31-c0b1-45c3-8334-78f871a79a9f/904d0d003c4a8c8f7fd5?experience=power-bi
+## 🖼️ Dashboard Preview
+
+![Loan Performance Overview](screenshots/overview.png)
+![Credit Risk Analysis](screenshots/credit-risk.png)
+![Decision Intelligence](screenshots/decision-intelligence.png)
+
+📁 [Download the Power BI file](dashboard.pbix)
+
 ## 🔍 Key Insights
 - Credit history is the **strongest factor** influencing loan approval  
 - Larger loan sizes have **higher rejection rates**  
